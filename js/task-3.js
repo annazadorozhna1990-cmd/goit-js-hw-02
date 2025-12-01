@@ -1,5 +1,5 @@
 function checkForSpam(message) {
-  const normMessage = message.tolowerCase();
+  const normMessage = message.toLowerCase();
 
   if (normMessage.includes("spam") || normMessage.includes("sale")) {
     return true;
